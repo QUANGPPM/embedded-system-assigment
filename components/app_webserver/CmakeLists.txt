@@ -1,0 +1,8 @@
+idf_component_register(
+    SRCS "app_webserver.c"
+    INCLUDE_DIRS "."
+    
+    REQUIRES esp_http_server
+    
+    PRIV_REQUIRES json lwip esp_wifi app_nvs nvs_flash
+)
